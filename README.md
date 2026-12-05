@@ -19,7 +19,7 @@ I'm a third-year Software Engineering student who likes working close to the sys
 
 **ARBET: A Unified AI Framework for Video Dataset Generation, Human Action Recognition, Character Animation, and Robotic Simulation**<br>
 *2026 International Conference on Artificial Intelligence Research and Application (ICAIRA)*, IEEE, pp. 1471–1481<br>
-[![DOI](https://img.shields.io/badge/DOI-10.1109%2FICAIRA72375.2026.11768421-00629B)](https://doi.org/10.1109/ICAIRA72375.2026.11768421)
+[![DOI](https://img.shields.io/badge/DOI-10.1109%2FICAIRA72375.2026.11768421-00629B)](https://doi.org/10.1109/ICAIRA72375.2026.11768421) [![Certificate](https://img.shields.io/badge/certificate-ICAIRA%202026-C8963E)](https://github.com/Mohamed-Yehia-ismail/ARBET-HAR-Studio/blob/main/docs/ICAIRA-2026-certificate.pdf)
 
 I led the two-person team that built the paper's **human action recognition module**: video preprocessing, training and evaluation of four architectures, and the desktop app. Our Transformer model reached **89.3% accuracy** on UCF101, against 55.8% for CNN-LSTM and 52.7% for CNN-GRU.
 
