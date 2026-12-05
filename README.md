@@ -28,7 +28,7 @@ I led the two-person team that built the paper's **human action recognition modu
 | Project | What it is | Stack |
 |---------|------------|-------|
 | **[ARBET · HAR Studio](https://github.com/Mohamed-Yehia-ismail/ARBET-HAR-Studio)** | Human action recognition in video: Transformer, CNN-GRU, CNN-LSTM and Two-Stream 3D CNN models with a desktop app (published at IEEE ICAIRA 2026) | Python, TensorFlow/Keras, OpenCV, PySide6 |
-| **[ErenOS](https://github.com/Mohamed-Yehia-ismail/ErenOS)** | Custom x86_64 Linux distribution built from source on an ARM64 machine, with its own init setup and system commands, tested in QEMU and flashed to USB | Buildroot, Linux 6.18, BusyBox, QEMU |
+| **[ErenOS](https://github.com/Mohamed-Yehia-ismail/ErenOS)** | Custom x86_64 Linux distribution built from source on an ARM64 machine: new system call, kernel module, e1000 network driver, init setup and system commands, tested in QEMU | Buildroot, Linux 6.18, BusyBox, QEMU |
 | **[LogFlow](https://github.com/Mohamed-Yehia-ismail/logflow)** | YAML-configured pipe-and-filter log processor, 5 tagged releases, error policies with a dead-letter channel, 144 tests at 99.87% line coverage | C++17, CMake, yaml-cpp, GoogleTest |
 
 ### Web
